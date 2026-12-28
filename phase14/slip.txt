@@ -1,0 +1,1 @@
+Maximum observed proxy dispatch slip in Phase 14 was 6.46 ms. In the earlier Phase 13 session it reached 50.2 ms. Comparisons between sessions therefore cannot identify cryptographic effects. The Phase 14 estimates use only paired trials from that experiment. Finite timer resolution, shared queues and scheduling changes can influence both latency and completion time.

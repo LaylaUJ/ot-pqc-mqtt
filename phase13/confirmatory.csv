@@ -1,0 +1,17 @@
+mode,alg,endpoint,n,estimate,low95,high95,low_adj,high_adj,decision
+broker,ec,late,40,-0.6,-2.8,1.625,-3.9,2.725,uncertain
+broker,ec,scheduled,40,-0.8,-2.375,0.825,-3.125,1.675,uncertain
+broker,ec,over50,40,1.0,-0.45,2.9,-0.9,4.05,uncertain
+broker,ec,ms,40,-14.348347476124763,-41.882106728032234,10.681662138104427,-57.39653108189814,22.208407650021748,uncertain
+broker,ml-dsa-44,late,40,-2.7,-4.575,-0.75,-5.525,0.225,uncertain
+broker,ml-dsa-44,scheduled,40,-1.1,-2.175,0.05,-2.7,0.65,uncertain
+broker,ml-dsa-44,over50,40,-0.25,-1.475,0.975,-2.1,1.625,uncertain
+broker,ml-dsa-44,ms,40,29.69584251046181,10.50435588747263,48.303076715320344,0.24129055831115706,57.270346248736516,higher
+link,ec,late,40,-0.1,-1.3,1.075,-1.925,1.65,uncertain
+link,ec,scheduled,40,-0.175,-0.925,0.6,-1.3,1.0,uncertain
+link,ec,over50,40,0.025,-0.4,0.475,-0.6,0.7,uncertain
+link,ec,ms,40,-5.465312498807907,-23.77515038691461,13.826835012286898,-32.21432870922145,23.930144617333887,uncertain
+link,ml-dsa-44,late,40,-0.6,-1.95,0.7,-2.65,1.3,uncertain
+link,ml-dsa-44,scheduled,40,-0.625,-1.475,0.275,-1.875,0.75,uncertain
+link,ml-dsa-44,over50,40,0.375,-0.65,1.4,-1.15,1.975,uncertain
+link,ml-dsa-44,ms,40,19.781864988803864,1.5292193528264761,37.83286336712539,-8.69489719499368,46.618964000716744,uncertain

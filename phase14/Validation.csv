@@ -1,0 +1,9 @@
+stress,signature,study,difference_pp,lo95,hi95
+broker,ec,crossover,-2.0,-3.2916666666666665,-0.6458333333333334
+broker,ec,validation,-0.6,-2.8,1.625
+broker,ml-dsa-44,crossover,-2.8541666666666665,-3.9583333333333335,-1.6458333333333333
+broker,ml-dsa-44,validation,-2.7,-4.575,-0.75
+link,ec,crossover,-0.7083333333333334,-1.4166666666666667,0.020833333333333332
+link,ec,validation,-0.1,-1.3,1.075
+link,ml-dsa-44,crossover,-1.3125,-2.2708333333333335,-0.3541666666666667
+link,ml-dsa-44,validation,-0.6,-1.95,0.7

@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+bin/
+runtime/
+*.pem
+*.key
+*.pfx
+*.dll
+*.exe
+*.log
+.env

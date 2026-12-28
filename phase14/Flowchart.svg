@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="1315" viewBox="0 0 1020 1315"><rect width="100%" height="100%" fill="white"/>
+<rect x="112" y="7" width="796" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="510" y="49.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Choose one severe workload</text>
+<text x="510" y="92.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">32 broker or 32 network windows</text>
+<polyline points="510,113 510,151" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,151 519.0,134.0 501.0,134.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<rect x="112" y="153" width="796" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="510" y="195.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Assign a balanced sequence</text>
+<text x="510" y="238.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">4 cryptographic profiles × 2 admission rules</text>
+<polyline points="510,259 510,298" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,298 519.0,281.0 501.0,281.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<rect x="112" y="300" width="796" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="510" y="342.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Initialize 96 clients and replay load</text>
+<text x="510" y="385.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Keep the telemetry stream connected at 100 Hz</text>
+<polyline points="510,406 510,448 253,448 253,487" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="253,487 262.0,470.0 244.0,470.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<polyline points="510,448 747,448 747,487" fill="none" stroke="#00665f" stroke-width="5"/>
+<polygon points="747,487 756.0,470.0 738.0,470.0" fill="#00665f" stroke="#00665f" stroke-width="4"/>
+<rect x="18" y="489" width="470" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="253" y="531.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Fixed admission</text>
+<text x="253" y="574.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Allow up to 2 activations</text>
+<rect x="512" y="489" width="470" height="106" rx="12" fill="#eaf6f2" stroke="#00665f" stroke-width="4"/>
+<text x="747" y="531.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00665f" font-weight="700">Predictive admission</text>
+<text x="747" y="574.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Update cap from 1 to 4</text>
+<polyline points="253,595 253,632 510,632 510,670" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,670 519.0,653.0 501.0,653.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<polyline points="747,595 747,632 510,632" fill="none" stroke="#00665f" stroke-width="5"/>
+<polygon points="510,632 527.0,641.0 527.0,623.0" fill="#00665f" stroke="#00665f" stroke-width="4"/>
+<rect x="112" y="672" width="796" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="510" y="714.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Replace credentials as slots open</text>
+<text x="510" y="757.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Verify TLS group, client identity and CONNACK</text>
+<polyline points="510,778 510,808" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,808 519.0,791.0 501.0,791.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<polygon points="510,811 810,901 510,991 210,901" fill="#fdf1e7" stroke="#90411f" stroke-width="4"/>
+<text x="510" y="894.56" text-anchor="middle" font-family="Arial" font-size="34" fill="#90411f" font-weight="700">All 96 clients</text>
+<text x="510" y="934.56" text-anchor="middle" font-family="Arial" font-size="34" fill="#90411f" font-weight="700">rotated?</text>
+<polyline points="810,901 995,901 995,427 510,427" fill="none" stroke="#90411f" stroke-width="5"/>
+<polygon points="510,427 527.0,436.0 527.0,418.0" fill="#90411f" stroke="#90411f" stroke-width="4"/>
+<text x="889" y="882.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#90411f" font-weight="700">No</text>
+<polyline points="510,992 510,1045" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,1045 519.0,1028.0 501.0,1028.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<text x="563" y="1028.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#00629b" font-weight="700">Yes</text>
+<rect x="112" y="1047" width="796" height="106" rx="12" fill="#eef5fa" stroke="#00629b" stroke-width="4"/>
+<text x="510" y="1089.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00629b" font-weight="700">Record delays, duration and bytes</text>
+<text x="510" y="1132.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Repeat for all eight trials in the window</text>
+<polyline points="510,1153 510,1195" fill="none" stroke="#00629b" stroke-width="5"/>
+<polygon points="510,1195 519.0,1178.0 501.0,1178.0" fill="#00629b" stroke="#00629b" stroke-width="4"/>
+<rect x="112" y="1197" width="796" height="106" rx="12" fill="#eaf6f2" stroke="#00665f" stroke-width="4"/>
+<text x="510" y="1239.22" text-anchor="middle" font-family="Arial" font-size="33" fill="#00665f" font-weight="700">Compare within the same window</text>
+<text x="510" y="1282.2" text-anchor="middle" font-family="Arial" font-size="30" fill="#10364e" font-weight="400">Estimate main effects and their interaction</text>
+</svg>
